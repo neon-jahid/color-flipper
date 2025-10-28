@@ -1,0 +1,22 @@
+#green {
+    background-color: green;
+}
+#blue {
+    background-color: blue;
+}
+
+#red {
+    background-color: red;
+}
+#random {
+    background-color: darkslategray;
+}
+button {
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+    cursor: pointer;
+    color: white;
+    border: none;
+}
